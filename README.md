@@ -39,6 +39,7 @@ Tools that extend functionality.
 
 General-purpose tools.
 
+* **[mangosnow](https://github.com/pkowwww/mangosnow)** — Snowfall overlay with wind, piles and snowmen
 * **[msnap](https://github.com/atheeq-rhxn/msnap)** — Screenshot and screen recording with GUI
 * **[mdisplay](https://github.com/ernestoCruz05/mdisplay)** — Drag-and-drop monitor layout editor
 * **[wshowkeys](https://github.com/DreamMaoMao/wshowkeys)** — Displays keypresses on screen
